@@ -1,4 +1,4 @@
-// Ascending 
+// Ascending
 #include<stdio.h>
 int main()
 {
