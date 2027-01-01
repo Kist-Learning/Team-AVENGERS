@@ -4,6 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>login page</title>
+     <style>
+        /* General page styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #feffff, #005eff);
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            color: rgb(0, 0, 0);
+            margin-bottom: 25px;
+        }
+
+        /* Login card */
+        main {
+            background-color: white;
+            width: 360px;
+            max-width: calc(100% - 32px);
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        fieldset {
+            border: none;
+            padding: 0;
+        }
+
+        legend {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e3c72;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        /* Input fields */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 1px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: 0.4s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #0460ff;
+            box-shadow: 0 0 5px rgba(42, 82, 152, 0.4);
+        }
+
+        /* Remember me */
+        input[type="checkbox"] {
+            accent-color: #2a5298;
+        }
+
+        .remember {
+    margin-left: 1px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+        }
+
+
+        label {
+            margin-left: 5px;
+        }
+
+        /* Login button */
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0062ff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #2f508d;
+            transform: translateY(-2px);
+        }
+
+        /* Links */
+        a {
+            color: #005eff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            text-align: center;
+            margin-top: 9px;
+        }
+
+        footer {
+            text-align: center;
+            color: #ddd;
+            margin-top: 25px;
+        }
+
+        /* Mobile screen styling */
+        @media (max-width: 450px) {
+            main {
+                padding: 22px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -51,14 +185,15 @@
                 >
 
                 <br><br>
-
+              
+                <div class="remember">
                 <input
                     type="checkbox"
                     id="remember"
                     name="remember"
-                >
+                > 
                 <label for="remember">Remember me</label>
-
+            </div>
                 <br><br>
 
                 <button type="submit">Login</button>
