@@ -1,0 +1,27 @@
+#include <stdio.h>
+int main()
+ {
+    float bill, discount = 0, to_pay;
+    printf("Enter total bill amount: ");
+    scanf("%f", &bill);
+    if (bill > 5000)
+	 {
+        discount = bill * 0.20; //[cite: 4] 20% discount
+    }
+	else if (bill >= 3000) 
+	{
+        discount = bill * 0.10; //[cite: 4] 10% discount
+    }
+	else if (bill >= 1000)
+	 {
+        discount = bill * 0.05; //[cite: 4] 5% discount
+    }
+	 else
+	  {
+        discount = 0.0; //[cite: 4] No discount
+    }
+    to_pay = bill - discount;
+    printf("Discount: Rs. %.2f\n", discount);
+    printf("Amount to pay: Rs. %.2f\n", to_pay);
+    return 0;
+}
